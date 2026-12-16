@@ -37,7 +37,7 @@ These users generally:
 
 ### The important part
 
-Your customer isn't simply:
+Our customer isn't simply:
 
 > **"Someone who likes journaling."**
 

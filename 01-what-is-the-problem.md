@@ -33,7 +33,7 @@
 
 > **People generate a huge amount of personal experience, thoughts, and insights, but they lack a system that preserves this information and turns it into meaningful, searchable self-knowledge.**
 
-That is the problem your application is trying to solve.
+That is the problem my application is trying to solve.
 
 And this gives you a very important distinction:
 
