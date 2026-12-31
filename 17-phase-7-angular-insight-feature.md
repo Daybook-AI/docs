@@ -11,6 +11,8 @@ Added a complete standalone Angular Insight feature integrated with the existing
 - Insight detail: [insight-detail.ts](../daybook-frontend/src/app/features/insights/pages/insight-detail/insight-detail.ts)
 - Insight history: [insight-history.ts](../daybook-frontend/src/app/features/insights/pages/insight-history/insight-history.ts)
 
+The [Insight detail page](../daybook-frontend/src/app/features/insights/pages/insight-detail/insight-detail.html) shows confidence alongside the observation dates. It displays the API score as a whole percentage, including `0%` for zero. A `null` score appears as “Unavailable”.
+
 ## API Service
 
 `InsightService` communicates with:
