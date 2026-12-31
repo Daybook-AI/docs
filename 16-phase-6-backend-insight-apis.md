@@ -64,7 +64,7 @@ Response fields:
 - bounded 500-character text excerpt
 - journal creation date
 
-Evidence is scoped by both insight ownership and journal ownership.
+For each insight in the active list, history, and detail view, `evidenceCount` counts only linked journals that belong to the authenticated user and have not been soft-deleted. It matches the evidence endpoint’s `meta.total` across all pages for the same data. If every supporting journal is deleted, the insight remains visible with a count of zero and an empty evidence list.
 
 ## Pagination
 
